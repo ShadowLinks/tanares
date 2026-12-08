@@ -3,7 +3,7 @@
         <name>Aberrant Arachnid Trail</name>
         <description>Aberrant Arachnid Trail (Arachnid Hunter’s) for Madwalker class from Tanares RPG</description>
         <author url="">Dragori Games</author>
-        <update version="0.0.1">
+        <update version="0.0.2">
             <file name="madwalker-arachnid.xml" url="https://github.com/ShadowLinks/tanares/raw/refs/heads/main/subclasses/madwalker-arachnid.xml"/>
         </update>
     </info>
