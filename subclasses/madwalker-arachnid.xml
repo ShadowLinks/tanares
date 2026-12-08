@@ -406,7 +406,7 @@
             <description>The creature ignores movement restrictions caused by webbing</description>
         </sheet>
     </element>
-    <element name="Arachne Ambusher" type="Companion" source="Tanares RPG 5e" id="ID_TRPG_ARCHTYPE_FEATURE_MADWALKER_ARACHNE_HUNTER">
+    <element name="Arachne Ambusher" type="Companion" source="Tanares RPG 5e" id="ID_TRPG_ARCHTYPE_FEATURE_MADWALKER_ARACHNE_AMBUSHER">
         <supports>penumbral-shape</supports>
         <requirements>[level:7],ID_TRPG_ARCHETYPE_MADWALKER_ARACHNID</requirements>
         <description>
@@ -434,8 +434,8 @@
             <set name="alignment">neutral evil</set>
             <set name="challenge">3</set>
             <set name="proficiency">2</set>
-            <set name="actions">ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_HUNTER_MULTIATTACK,ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_HUNTER_POISONOUS_CLAW,ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_HUNTER_WEB</set>
-            <set name="traits">ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_PROWLERS,ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_SPIDER_CLIMB,ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_WEB_SENSE,ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_WEB_WALKER</set>
+            <set name="actions">ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_AMBUSHER_MULTIATTACK,ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_AMBUSHER_POISONOUS_CLAW,ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_AMBUSHER_WEB</set>
+            <set name="traits">ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_PROWLERS,ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_SPIDER_CLIMB,ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_WEB_SENSE,ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_WEB_WALKER</set>
         </setters>
         <rules>
             <stat name="companion:ac" value="16"/>
@@ -447,7 +447,7 @@
             <stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base"/>
         </rules>
     </element>
-    <element name="Multiattack" type="Companion Action" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_HUNTER_MULTIATTACK">
+    <element name="Multiattack" type="Companion Action" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_AMBUSHER_MULTIATTACK">
         <description>
             <p>The arachne soldier makes three Poisonous Claw attacks.</p>
         </description>
@@ -455,7 +455,7 @@
             <description>The arachne soldier makes three Poisonous Claw attacks.</description>
         </sheet>
     </element>
-    <element name="Poisonous Claw" type="Companion Action" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_HUNTER_POISONOUS_CLAW">
+    <element name="Poisonous Claw" type="Companion Action" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_AMBUSHER_POISONOUS_CLAW">
         <description>
             <p>Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 8 (1d6 + 5) slashing damage plus 2 (1d4) poison damage.</p>
         </description>
@@ -463,7 +463,7 @@
             <description>Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 8 (1d6 + 5) slashing damage plus 2 (1d4) poison damage.</description>
         </sheet>
     </element>
-    <element name="Web (Recharge 5-6)" type="Companion Action" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_HUNTER_WEB">
+    <element name="Web (Recharge 5-6)" type="Companion Action" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_ACTION_MADWALKER_ARACHNE_AMBUSHER_WEB">
         <description>
             <p>Ranged Weapon Attack: +7 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage).</p>
         </description>
@@ -471,7 +471,7 @@
             <description>Ranged Weapon Attack: +7 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage).</description>
         </sheet>
     </element>
-    <element name="Prowlers" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_PROWLERS">
+    <element name="Prowlers" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_PROWLERS">
         <description>
             <p>The creature has advantage on Dexterity (Stealth) checks made to hide.</p>
         </description>
@@ -479,7 +479,7 @@
             <description>The creature has advantage on Dexterity (Stealth) checks made to hide.</description>
         </sheet>
     </element>
-    <element name="Spider Climb" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_SPIDER_CLIMB">
+    <element name="Spider Climb" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_SPIDER_CLIMB">
         <description>
             <p>The creature can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>
         </description>
@@ -487,7 +487,7 @@
             <description>The creature can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</description>
         </sheet>
     </element>
-    <element name="Web Sense" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_WEB_SENSE">
+    <element name="Web Sense" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_WEB_SENSE">
         <description>
             <p>While in contact with a web, the creature knows the exact location of any other creature in contact with the same web.</p>
         </description>
@@ -495,7 +495,7 @@
             <description>While in contact with a web, the creature knows the exact location of any other creature in contact with the same web.</description>
         </sheet>
     </element>
-    <element name="Web Walker" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_HUNTER_WEB_WALKER">
+    <element name="Web Walker" type="Companion Trait" source="Tanares RPG 5e" id="ID_TRPG_COMPANION_TRAIT_MADWALKER_ARACHNE_AMBUSHER_WEB_WALKER">
         <description>
             <p>The creature ignores movement restrictions caused by webbing</p>
         </description>
